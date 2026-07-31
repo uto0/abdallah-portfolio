@@ -47,83 +47,107 @@
     </div>
   </aside>
 
-  <main class="site-main">
-    <section class="panel active" id="home" data-panel="home">
-      <div class="hero-grid">
-        <div class="hero-image-wrap">
-          <div class="hero-image placeholder-portrait">
-            <span>YOUR<br>PHOTO</span>
-          </div>
-          <div class="hero-frame"></div>
-          <span class="vertical-word">PORTFOLIO</span>
+ <main class="site-main">
+  <section class="panel active" id="home" data-panel="home">
+    <div class="hero-grid">
+
+      <div class="hero-content">
+        <span class="eyebrow">
+          Computer Engineer · Website Developer
+        </span>
+
+        <h1>
+          Building digital experiences with <em>purpose.</em>
+        </h1>
+
+        <p>
+          I design and develop modern, responsive websites that help businesses
+          communicate clearly, perform better and grow online.
+        </p>
+
+        <div class="hero-actions">
+          <a
+            href="#portfolio"
+            class="btn btn-dark nav-trigger"
+            data-section="portfolio"
+          >
+            View my work
+          </a>
+
+          <a
+            href="#contact"
+            class="text-link nav-trigger"
+            data-section="contact"
+          >
+            Start a project
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
         </div>
 
-        <div class="hero-content">
-          <span class="eyebrow">Computer Engineer · Website Developer</span>
-          <h1>Building digital experiences with <em>purpose.</em></h1>
-          <p>
-            I design and develop modern, responsive websites that help businesses
-            communicate clearly, perform better and grow online.
-          </p>
-
-          <div class="hero-actions">
-            <a href="#portfolio" class="btn btn-dark nav-trigger" data-section="portfolio">View my work</a>
-            <a href="#contact" class="text-link nav-trigger" data-section="contact">
-              Start a project <i class="fa-solid fa-arrow-right"></i>
-            </a>
-          </div>
-
-          <div class="hero-meta">
-            <div><strong>Based in</strong><span>United Arab Emirates</span></div>
-            <div><strong>Focus</strong><span>Web, WordPress & Digital Solutions</span></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="panel" id="about" data-panel="about">
-      <div class="section-shell">
-        <header class="section-header">
-          <span class="section-number">02</span>
+        <div class="hero-meta">
           <div>
-            <span class="eyebrow">Biography</span>
-            <h2>A developer with an engineering mindset.</h2>
-          </div>
-        </header>
-
-        <div class="about-layout">
-          <div class="about-copy">
-            <p class="lead">
-              I'm Abdallah Osama, a Computer Engineer and Website Developer based
-              in the UAE. I build professional websites, landing pages and digital
-              experiences for companies and growing brands.
-            </p>
-            <p>
-              My work combines clean visual design with practical development.
-              I focus on responsive layouts, performance, usability, WordPress,
-              hosting, domains and reliable deployment.
-            </p>
-            <a href="#" class="btn btn-outline">Download CV</a>
+            <strong>Based in</strong>
+            <span>United Arab Emirates</span>
           </div>
 
-          <div class="personal-info">
-            <div><span>Name</span><strong>Abdallah Osama</strong></div>
-            <div><span>Location</span><strong>United Arab Emirates</strong></div>
-            <div><span>Email</span><strong>your@email.com</strong></div>
-            <div><span>Availability</span><strong>Freelance & Full-Time</strong></div>
+          <div>
+            <strong>Focus</strong>
+            <span>Web, WordPress & Digital Solutions</span>
           </div>
-        </div>
-
-        <div class="stats-grid">
-          <article><strong>10+</strong><span>Web projects</span></article>
-          <article><strong>100%</strong><span>Responsive design</span></article>
-          <article><strong>6+</strong><span>Core services</span></article>
-          <article><strong>UAE</strong><span>Based & available</span></article>
         </div>
       </div>
-    </section>
 
-    <section class="panel" id="portfolio" data-panel="portfolio">
+    </div>
+  </section>
+
+  <section class="panel" id="about" data-panel="about">
+    <div class="section-shell">
+      <header class="section-header">
+        <span class="section-number">02</span>
+        <div>
+          <span class="eyebrow">About me</span>
+          <h2>Computer engineer and web developer crafting thoughtful digital experiences.</h2>
+        </div>
+      </header>
+
+      <div class="about-layout">
+        <div class="about-copy">
+          <p class="lead">I build websites that feel clear, modern and purposeful — from corporate presence to campaign-driven landing pages.</p>
+          <p>I combine engineering thinking with visual design to create responsive products that work smoothly across devices and present a strong brand story.</p>
+          <p>My work spans web development, WordPress solutions, technical setup and ongoing improvements for businesses in the UAE and beyond.</p>
+          <a href="#contact" class="btn btn-dark nav-trigger" data-section="contact">Let's talk</a>
+        </div>
+
+        <div class="personal-info">
+          <div><span>Location</span><strong>United Arab Emirates</strong></div>
+          <div><span>Specialty</span><strong>Web Development & WordPress</strong></div>
+          <div><span>Email</span><strong>your@email.com</strong></div>
+          <div><span>Focus</span><strong>Responsive, conversion-ready sites</strong></div>
+        </div>
+      </div>
+
+      <div class="stats-grid">
+        <article>
+          <strong>8+</strong>
+          <span>Years of learning and building</span>
+        </article>
+        <article>
+          <strong>40+</strong>
+          <span>Projects shaped with purpose</span>
+        </article>
+        <article>
+          <strong>100%</strong>
+          <span>Responsive and modern delivery</span>
+        </article>
+        <article>
+          <strong>24/7</strong>
+          <span>Support-minded collaboration</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" id="portfolio" data-panel="portfolio">
       <div class="section-shell">
         <header class="section-header">
           <span class="section-number">03</span>
@@ -233,22 +257,18 @@
 
           <div class="tab-panel active" data-tab-panel="work">
             <article class="timeline-item">
-              <span>2025 — Present</span>
               <div><h3>Website Developer</h3><h4>Freelance & Company Projects</h4><p>Building corporate websites, landing pages and WordPress solutions for UAE and Saudi businesses.</p></div>
             </article>
             <article class="timeline-item">
-              <span>2025</span>
               <div><h3>Embedded Systems Intern</h3><h4>CubeSat Project</h4><p>Firmware and hardware integration using STM32, ESP32, Raspberry Pi CM4 and communication protocols.</p></div>
             </article>
             <article class="timeline-item">
-              <span>2024 — Present</span>
               <div><h3>Satellite Technology Instructor</h3><h4>SpacePoint</h4><p>Delivering workshops and mentoring learners in satellite and embedded systems projects.</p></div>
             </article>
           </div>
 
           <div class="tab-panel" data-tab-panel="education">
             <article class="timeline-item">
-              <span>Graduated 2025</span>
               <div><h3>B.Sc. Computer Engineering</h3><h4>Ajman University, UAE</h4><p>Focused on embedded systems, computer hardware, networking and digital technologies.</p></div>
             </article>
           </div>
