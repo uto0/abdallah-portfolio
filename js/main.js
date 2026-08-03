@@ -54,26 +54,4 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  const modal = document.querySelector(".project-modal");
-  const modalTitle = document.querySelector(".modal-title");
-
-  function closeModal() {
-    modal.classList.remove("open");
-    modal.setAttribute("aria-hidden", "true");
-  }
-
-  document.querySelectorAll(".project-open").forEach(button => {
-    button.addEventListener("click", event => {
-      event.stopPropagation();
-      modalTitle.textContent = button.dataset.project;
-      modal.classList.add("open");
-      modal.setAttribute("aria-hidden", "false");
-    });
-  });
-
-  document.querySelector(".modal-close").addEventListener("click", closeModal);
-  document.querySelector(".modal-backdrop").addEventListener("click", closeModal);
-  document.addEventListener("keydown", event => {
-    if (event.key === "Escape") closeModal();
-  });
 });
