@@ -343,15 +343,37 @@ h1 em { color: var(--accent); font-weight: 600; }
 .project-card:hover .project-visual { transform: scale(.985); filter: saturate(1.05); }
 .project-info {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: space-between;
-  padding: 20px 0 26px;
+  gap: 16px;
+  padding: 16px 0 0;
 }
-.project-info span { color: var(--accent); font-size: 11px; text-transform: uppercase; letter-spacing: 1.5px; }
-.project-info h3 { margin: 6px 0 0; font-family: "Playfair Display", serif; font-size: 25px; }
-.project-title-link { display: inline-block; }
+.project-details {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+.project-category {
+  margin-top: 6px;
+  color: var(--accent);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+.project-info h3 {
+  margin: 0;
+  font-family: "Playfair Display", serif;
+  font-size: 25px;
+}
+.project-title-link {
+  display: inline-block;
+  color: inherit;
+}
 .project-open {
   display: grid;
+  flex-shrink: 0;
   place-items: center;
   width: 45px; height: 45px;
   border: 1px solid var(--line);
