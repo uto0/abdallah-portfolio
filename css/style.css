@@ -574,3 +574,8 @@ html:not(.js) .panel { position: relative; opacity: 1; visibility: visible; tran
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* Links to the service pages and the Arabic version */
+.service-link { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 6px; }
+.service-link:hover { color: var(--accent); }
+.lang-link { color: var(--white); font-size: 14px; }
