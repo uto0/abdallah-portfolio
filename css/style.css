@@ -561,3 +561,16 @@ h1 em { color: var(--accent); font-weight: 600; }
   .tab-buttons { gap: 16px; overflow-x: auto; }
   .modal-card { padding: 45px 25px 30px; }
 }
+
+/* Project cards: hover zoom, keyboard focus, no-JS and reduced motion */
+.project-visual img { transition: transform .8s var(--ease); }
+.project-card:hover .project-visual img { transform: scale(1.045); }
+.project-desc { color: var(--muted); line-height: 1.6; margin: 8px 0 0; font-size: 14px; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+html:not(.js) body { overflow: auto; }
+html:not(.js) .page-loader { display: none; }
+html:not(.js) .site-main { height: auto; overflow: visible; }
+html:not(.js) .panel { position: relative; opacity: 1; visibility: visible; transform: none; overflow: visible; display: block; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
